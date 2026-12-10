@@ -17,12 +17,11 @@
       <p class="eyebrow">Architect Rewind Tool</p>
       <h1>PLAYER REWIND LIBRARY</h1>
     </div>
-    <p class="tagline">Every player rewind by era. Pick an era or search a name, then download it or go straight to placing it.</p>
+    <p class="tagline">Every player rewind by era. Pick an era or search a name, then download it or start running it.</p>
   </div>
   <nav class="tabs" aria-label="Architect Rewind Tool"><div class="wrap">
     <a href="index.html">Start Here</a>
-    <a href="prepare.html">Prepare the Rewind</a>
-    <a href="place.html">Place a Rewind</a>
+    <a href="run.html">Run a Rewind</a>
     <a href="library.html" aria-current="page">Player Rewind Library</a>
     <a href="cheat.html">Cheat Sheet</a>
   </div></nav>
@@ -69,8 +68,7 @@ function draw() {
     tr.appendChild(td(f.file, 'mono'));
     const act = document.createElement('td'), box = document.createElement('div'); box.className = 'actions';
     if (f.url && /^https:\/\//.test(f.url)) box.appendChild(link('⬇ Download', f.url, true));
-    box.appendChild(link('Place', 'place.html?f=' + encodeURIComponent(f.file)));
-    box.appendChild(link('Prepare', 'prepare.html?f=' + encodeURIComponent(f.file)));
+    box.appendChild(link('Run it ➜', 'run.html?f=' + encodeURIComponent(f.file)));
     act.appendChild(box); tr.appendChild(act); body.appendChild(tr);
   });
   if (DATA.ok) $('status').textContent = list.length + ' of ' + DATA.files.length + ' rewinds shown' + (DATA.settings.refreshed ? ' · list refreshed ' + DATA.settings.refreshed : '');

@@ -1,0 +1,487 @@
+set-config-entry --guid=redseiko.valheim.comfytools.prefabulous --section=prefabSwap --key=isCreatorSet --value=true
+
+//Swap Chests	
+/select-prefab --p=piece_chest_blackmetal --r=200 --uh
+/replace-prefab --t=piece_chest_blackmetal
+/select-prefab --p=piece_chest_wood --r=200 --uh
+/replace-prefab --t=piece_chest_wood
+/select-prefab --p=piece_chest_barrel --r=200 --uh
+/replace-prefab --t=piece_chest_barrel
+/select-prefab --p=stonechest --r=200 --uh
+/replace-prefab --t=stonechest
+/select-prefab --p=piece_chest_private --r=200 --uh
+/replace-prefab --t=piece_chest_private
+/select-prefab --p=TreasureChest_blackforest --r=200 --uh
+/replace-prefab --t=TreasureChest_blackforest
+/select-prefab --p=TreasureChest_trollcave --r=200 --uh
+/replace-prefab --t=TreasureChest_trollcave
+/select-prefab --p=TreasureChest_swamp --r=200 --uh
+/replace-prefab --t=TreasureChest_swamp
+/select-prefab --p=TreasureChest_sunkencrypt --r=200 --uh
+/replace-prefab --t=TreasureChest_sunkencrypt
+/select-prefab --p=TreasureChest_plainsfortress_hildir --r=200 --uh
+/replace-prefab --t=TreasureChest_plainsfortress_hildir
+/select-prefab --p=TreasureChest_plains_stone --r=200 --uh
+/replace-prefab --t=TreasureChest_plains_stone
+/select-prefab --p=TreasureChest_mountains --r=200 --uh
+/replace-prefab --t=TreasureChest_mountains
+/select-prefab --p=TreasureChest_mountaincave_hildir --r=200 --uh
+/replace-prefab --t=TreasureChest_mountaincave_hildir
+/select-prefab --p=TreasureChest_meadows_combat --r=200 --uh
+/replace-prefab --t=TreasureChest_meadows_combat
+/select-prefab --p=TreasureChest_meadows_buried --r=200 --uh
+/replace-prefab --t=TreasureChest_meadows_buried
+/select-prefab --p=TreasureChest_meadows --r=200 --uh
+/replace-prefab --t=TreasureChest_meadows
+/select-prefab --p=TreasureChest_heath_hildir --r=200 --uh
+/replace-prefab --t=TreasureChest_heath_hildir --uh
+/select-prefab --p=TreasureChest_heath --r=200 --uh
+/replace-prefab --t=TreasureChest_heath --uh
+/select-prefab --p=TreasureChest_forestcrypt_hildir --r=200 --uh
+/replace-prefab --t=TreasureChest_forestcrypt_hildir --uh
+/select-prefab --p=TreasureChest_forestcrypt --r=200 --uh
+/replace-prefab --t=TreasureChest_forestcrypt --uh
+/select-prefab --p=TreasureChest_fCrypt --r=200 --uh
+/replace-prefab --t=TreasureChest_fCrypt --uh
+/select-prefab --p=TreasureChest_dvergrtown --r=200 --uh
+/replace-prefab --t=TreasureChest_dvergrtown --uh
+/select-prefab --p=TreasureChest_dvergrtower --r=200 --uh
+/replace-prefab --t=TreasureChest_dvergrtower --uh
+/select-prefab --p=TreasureChest_dvergr_loose_stone --r=200 --uh
+/replace-prefab --t=TreasureChest_dvergr_loose_stone --uh
+/select-prefab --p=TreasureChest_charredfortress --r=200 --uh
+/replace-prefab --t=TreasureChest_charredfortress --uh
+/select-prefab --p=TreasureChest_ashland_stone --r=200 --uh
+/replace-prefab --t=TreasureChest_ashland_stone --uh
+/select-prefab --p=piece_chest --r=200 --uh
+/replace-prefab --t=piece_chest --uh
+
+//Swap Pots
+/select-prefab --p=piece_pot1_red --r=200 --uh
+/replace-prefab --t=piece_pot1_red --uh
+/select-prefab --p=piece_pot2_red --r=200 --uh
+/replace-prefab --t=piece_pot2_red --uh
+/select-prefab --p=piece_pot3_red --r=200 --uh
+/replace-prefab --t=piece_pot3_red --uh
+/select-prefab --p=piece_pot1 --r=200 --uh
+/replace-prefab --t=piece_pot1 --uh
+/select-prefab --p=piece_pot2 --r=200 --uh
+/replace-prefab --t=piece_pot2 --uh
+/select-prefab --p=piece_pot3 --r=200 --uh
+/replace-prefab --t=piece_pot3 --uh
+/select-prefab --p=piece_pot1_cracked --r=200 --uh
+/replace-prefab --t=piece_pot1_cracked --uh
+/select-prefab --p=piece_pot2_cracked --r=200 --uh
+/replace-prefab --t=piece_pot2_cracked --uh
+/select-prefab --p=piece_pot3_cracked --r=200 --uh
+/replace-prefab --t=piece_pot3_cracked --uh
+
+//Swap Plants	
+/select-prefab --p=BlueberryBush --r=200
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=CloudberryBush --r=200
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=goblin_totempole --r=200
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=hanging_hairstrands --r=200
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Ashstone --r=200
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Barley --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Barley_Wild --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_BlackCoreStand --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_BogIronOre --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Branch --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Carrot --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Charredskull --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Dandelion --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_DragonEgg --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_DvergerThing --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_DvergrLantern --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_DvergrMineTreasure --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_DvergrStein --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Fiddlehead --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Fishingrod --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Flax --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Flax_Wild --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Flint --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_ForestCryptRemains01 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_ForestCryptRemains02 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_ForestCryptRemains03 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_ForestCryptRemains04 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Hairstrands01 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Hairstrands02 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_HardRockOffspring --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_MeatPile --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Meteorite --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_MoltenCoreStand --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_MountainCaveCrystal --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_MountainCaveObsidian --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_MountainRemains01_buried --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+del --p=Pickable_Mushroom --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Mushroom_blue --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Mushroom_JotunPuffs --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Mushroom_Magecap --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Mushroom_yellow --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Obsidian --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Onion --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Pot_Shard --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_RoyalJelly --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_SeedCarrot --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_SeedOnion --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_SeedTurnip --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_SmokePuff --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Stone --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_StoneRock --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_SulfurRock --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_SurtlingCoreStand --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Swordpiece1 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Swordpiece2 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Swordpiece3 --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Tar --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_TarBig --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Thistle --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Tin --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_Turnip --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=Pickable_VoltureEgg --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=RaspberryBush --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=VineAsh --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+/select-prefab --p=VineGreen --r=200 --uh
+/set-custom-field --c=Pickable --f=m_respawnTimeMinutes --float=0.001
+/set-custom-field --c=Pickable --f=m_amount --int=0
+/set-custom-field --c=Pickable --f=m_bonusYieldAmount --int=0
+/set-custom-field --c=Pickable --f=m_minAmountScaled --int=0
+//Swap Misc		
+/select-prefab --p=Cart --r=200 --uh
+/replace-prefab --t=Cart --uh
+/select-prefab --p=piece_bathtub --r=200 --uh
+/replace-prefab --t=piece_bathtub --uh
+/select-prefab --p=piece_cartographytable --r=200 --uh
+/replace-prefab --t=piece_cartographytable --uh
+/select-prefab --p=piece_oven --r=200 --uh
+/replace-prefab --t=piece_oven --uh
+/select-prefab --p=smelter --r=200 --uh
+/replace-prefab --t=smelter --uh
+/select-prefab --p=blastfurnace --r=200 --uh
+/replace-prefab --t=blastfurnace --uh
+/select-prefab --p=fermenter --r=200 --uh
+/replace-prefab --t=fermenter --uh
+/select-prefab --p=eitrrefinery --r=200 --uh
+/replace-prefab --t=eitrrefinery --uh
+/select-prefab --p=charred_shieldgenerator --r=200 --uh
+/replace-prefab --t=charred_shieldgenerator --uh
+/select-prefab --p=portal_wood --r=200 --uh
+/set-custom-field --c=TeleportWorld --f=m_activationRange --float=3
+/set-custom-field --c=TeleportWorld --f=m_allowAllItems --bool=False
+/select-prefab --p=portal_stone --r=200 --uh
+/set-custom-field --c=TeleportWorld --f=m_activationRange --float=3
+/set-custom-field --c=TeleportWorld --f=m_allowAllItems --bool=False
+/select-prefab --p=portal --r=200 --uh
+/set-custom-field --c=TeleportWorld --f=m_activationRange --float=3
+/set-custom-field --c=TeleportWorld --f=m_allowAllItems --bool=False
+/select-prefab --p=piece_Lavalantern --r=200 --uh
+/replace-prefab --t=piece_Lavalantern --uh
+
+
+//Swap Fires
+/select-prefab --p=hearth --uh --r=200
+/replace-prefab --t=hearth --uh
+/select-prefab --p=bonfire --uh --r=200
+/replace-prefab --t=bonfire --uh
+/select-prefab --p=piece_firepit --uh --r=200
+/replace-prefab --t=piece_firepit --uh
+/select-prefab --p=fire_pit_iron --uh --r=200
+/replace-prefab --t=fire_pit_iron --uh
+
+//Swap Creator Shop Items
+/select-prefab --p=goblin_banner --uh --r=200
+/replace-prefab --t=goblin_banner --uh						
+/select-prefab --p=goblin_pole_small --uh --r=200
+/replace-prefab --t=goblin_pole_small --uh
+/select-prefab --p=goblin_roof_45d --uh --r=200
+/replace-prefab --t=goblin_roof_45d --uh	
+/select-prefab --p=goblin_roof_45d_corner --uh --r=200
+/replace-prefab --t=goblin_roof_45d_corner --uh	
+/select-prefab --p=goblin_roof_cap --uh --r=200
+/replace-prefab --t=goblin_roof_cap --uh	
+/select-prefab --p=goblin_stairs --uh --r=200
+/replace-prefab --t=goblin_stairs --uh	
+/select-prefab --p=goblin_stepladder --uh --r=200
+/replace-prefab --t=goblin_stepladder --uh	
+/select-prefab --p=goblin_woodwall_1m --uh --r=200
+/replace-prefab --t=goblin_woodwall_1m --uh
+/select-prefab --p=goblin_woodwall_2m --uh --r=200
+/replace-prefab --t=goblin_woodwall_2m --uh
+/select-prefab --p=goblin_woodwall_2m_ribs --uh --r=200
+/replace-prefab --t=goblin_woodwall_2m_ribs --uh
+/select-prefab --p=goblin_fence --uh --r=200
+/replace-prefab --t=goblin_fence --uh
+/select-prefab --p=trader_wagon_destructable --uh --r=200
+/replace-prefab --t=trader_wagon_destructable --uh
+/select-prefab --p=Skull1 --uh --r=200
+/replace-prefab --t=Skull1 --uh
+/select-prefab --p=Skull2 --uh --r=200
+/replace-prefab --t=Skull2 --uh
+/select-prefab --p=StatueCorgi --uh --r=200
+/replace-prefab --t=StatueCorgi --uh
+/select-prefab --p=StatueDeer --uh --r=200
+/replace-prefab --t=StatueDeer --uh
+/select-prefab --p=StatueEvil --uh --r=200
+/replace-prefab --t=StatueEvil --uh
+/select-prefab --p=StatueHare --uh --r=200
+/replace-prefab --t=StatueHare --uh
+/select-prefab --p=StatueSeed --uh --r=200
+/replace-prefab --t=StatueSeed --uh
+/select-prefab --p=GlowingMushroom --uh --r=200
+/set-custom-field --c=Piece --f=m_canBeRemoved --bool=False
