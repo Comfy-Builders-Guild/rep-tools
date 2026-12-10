@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cheat Sheet · Architect Rewind Tool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="rewind.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Architect Rewind Tool</p>
+      <h1>CHEAT SHEET</h1>
+    </div>
+    <p class="tagline">Rewind commands, arguments, the rotation chart and what the words mean.</p>
+  </div>
+  <nav class="tabs" aria-label="Architect Rewind Tool"><div class="wrap">
+    <a href="index.html">Start Here</a>
+    <a href="prepare.html">Prepare the Rewind</a>
+    <a href="place.html">Place a Rewind</a>
+    <a href="library.html">Player Rewind Library</a>
+    <a href="cheat.html" aria-current="page">Cheat Sheet</a>
+  </div></nav>
+  <div class="stripe"></div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2>Turns (multiples of 11.25)</h2>
+    <div class="turns"><span>11.25</span><span>101.25</span><span>191.25</span><span>281.25</span><span>22.5</span><span>112.5</span><span>202.5</span><span>292.5</span><span>33.75</span><span>123.75</span><span>213.75</span><span>303.75</span><span class="usual">45</span><span class="usual">135</span><span class="usual">225</span><span class="usual">315</span><span>56.25</span><span>146.25</span><span>236.25</span><span>326.25</span><span>67.5</span><span>157.5</span><span>247.5</span><span>337.5</span><span>78.75</span><span>168.75</span><span>258.75</span><span>348.75</span><span class="usual">90</span><span class="usual">180</span><span class="usual">270</span><span class="usual">360</span></div>
+    <p class="hint" style="margin-top:10px">The highlighted ones are the usual turns. Use those when a player doesn't ask for a specific angle.</p>
+  </section>
+  <section class="card">
+    <h2>Load a build: /lb · /loadbuild · /load-build-at-pin</h2>
+    <div class="tablewrap"><table class="list"><thead><tr><th>Argument</th><th>Short</th><th>What it does</th></tr></thead><tbody><tr><td class="mono">--filename=&lt;name&gt;</td><td class="mono">--fn=</td><td>Required. The file name from inside your builds folder.</td></tr><tr><td class="mono">--buildorigin</td><td class="mono">--bo</td><td>Loads at the exact spot it was saved, even if you're somewhere else.</td></tr><tr><td class="mono">--buildrotation</td><td class="mono">--br</td><td>Loads in the rotation it was saved in.</td></tr><tr><td class="mono">--position=&lt;x,y,z&gt;</td><td class="mono">--pos=</td><td>Loads at these coordinates. You don't need to be standing there.</td></tr><tr><td class="mono">--rotation=&lt;x,y,z&gt;</td><td class="mono">--rot=</td><td>Turns it from the saved rotation. Usually only the middle number, like --rot=0,90,0.</td></tr><tr><td class="mono">--translate=&lt;x,y,z&gt;</td><td class="mono">--t=</td><td>Loads this many meters away from you, like --t=5,0,0 for 5m to the right.</td></tr><tr><td class="mono">--ignore=&lt;a,b&gt;</td><td class="mono">--ig=</td><td>Loads everything except these prefabs, like --ig=portal,portal_wood.</td></tr><tr><td class="mono">--include=&lt;a,b&gt;</td><td class="mono">--in=</td><td>Loads only these prefabs.</td></tr><tr><td class="mono">--filter-mobs=matching</td><td class="mono"></td><td>Leaves mobs out. nonmatching loads only the mobs.</td></tr><tr><td class="mono">/load-build-at-pin</td><td class="mono"></td><td>Same as /lb but loads at your pin.</td></tr><tr><td class="mono">/undolb</td><td class="mono"></td><td>Removes the last build you loaded. Each time you run it, it removes one more.</td></tr></tbody></table></div>
+  </section>
+  <section class="card">
+    <h2>Save a build: /sb · /savebuild (needs a pin)</h2>
+    <div class="tablewrap"><table class="list"><thead><tr><th>Argument</th><th>Short</th><th>What it does</th></tr></thead><tbody><tr><td class="mono">--filename=&lt;name&gt;</td><td class="mono">--fn=</td><td>Required. The name to save it as.</td></tr><tr><td class="mono">--radius=&lt;123&gt;</td><td class="mono">--r=</td><td>Required. How far around the pin to save.</td></tr><tr><td class="mono">--origin=&lt;x,y,z&gt;</td><td class="mono">--o=</td><td>Saves around these coordinates.</td></tr><tr><td class="mono">--ignore / --include</td><td class="mono">--ig= / --in=</td><td>Leave out, or only save, these prefabs.</td></tr></tbody></table></div>
+  </section>
+  <section class="card">
+    <h2>Pin</h2>
+    <div class="tablewrap"><table class="list"><thead><tr><th>Command</th><th>Short</th><th>What it does</th></tr></thead><tbody><tr><td class="mono">/pinorigin</td><td class="mono">/pin</td><td>Drops a pin at your feet. Or use the Pin on the build hammer's Misc tab.</td></tr><tr><td class="mono">--radius / --position / --rotation</td><td class="mono">--r= --pos= --rot=</td><td>Optional, to pin with a radius, at coordinates, or turned.</td></tr><tr><td class="mono">/unpin</td><td class="mono"></td><td>Removes the pin.</td></tr><tr><td class="mono">/showradius --r=N</td><td class="mono">/showr --r=N</td><td>Shows how far a radius reaches. Use it before saving so nothing gets cut off.</td></tr></tbody></table></div>
+  </section>
+  <section class="card">
+    <h2>Other commands you'll use</h2>
+    <div class="tablewrap"><table class="list"><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td class="mono">/playfile CleanSpaceIsland.txt</td><td>Clears spawners and drops before placing a space island or farm.</td></tr><tr><td class="mono">/clearsector</td><td>Deletes everything in this sector. Can't be undone. Big builds can span more than one sector.</td></tr><tr><td class="mono">/del --p=_ALL_ --r=5</td><td>Prefabulous: deletes everything in the radius. Keep it small. There's no coming back from /del.</td></tr></tbody></table></div>
+  </section>
+  <section class="card">
+    <h2>What the words mean</h2>
+    <div class="tablewrap"><table class="list"><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td><b>Build</b></td><td>Any saved set of pieces you can load: a structure, land, or both.</td></tr><tr><td><b>Load build</b></td><td>Putting a saved build into the world with /lb or /load-build-at-pin.</td></tr><tr><td><b>Pin</b></td><td>A marker you load or save around, so it doesn't depend on where you're standing.</td></tr><tr><td><b>LocationProxy</b></td><td>The yellow bubble (with Remarkable) that marks a world location, like a boss altar. Land builds have one.</td></tr><tr><td><b>Rotation</b></td><td>How far a build is turned. Save at 0,0,0 so turning it later is easy math.</td></tr><tr><td><b>ZDO</b></td><td>The record behind every object in the world. Rewind saves and loads these.</td></tr><tr><td><b>Zone Control</b></td><td>Small green bubbles (with Remarkable) that mark spawners.</td></tr></tbody></table></div>
+  </section>
+</main>
+
+<footer class="wrap site">Comfy Builders Guild rep tools. Practice in your own world before you touch the live server.</footer>
+<script>
+
+</script>
+</body>
+</html>

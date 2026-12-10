@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Player Rewind Library · Architect Rewind Tool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="rewind.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Architect Rewind Tool</p>
+      <h1>PLAYER REWIND LIBRARY</h1>
+    </div>
+    <p class="tagline">Every player rewind by era. Pick an era or search a name, then download it or go straight to placing it.</p>
+  </div>
+  <nav class="tabs" aria-label="Architect Rewind Tool"><div class="wrap">
+    <a href="index.html">Start Here</a>
+    <a href="prepare.html">Prepare the Rewind</a>
+    <a href="place.html">Place a Rewind</a>
+    <a href="library.html" aria-current="page">Player Rewind Library</a>
+    <a href="cheat.html">Cheat Sheet</a>
+  </div></nav>
+  <div class="stripe"></div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <div class="row2" style="max-width:640px">
+      <div class="field"><label for="era">Era</label><select id="era"><option value="">All eras</option></select></div>
+      <div class="field"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Player, ticket # or file name"></div>
+    </div>
+    <p class="status" id="status" style="margin-top:12px">Loading the rewind list...</p>
+  </section>
+  <section class="card">
+    <div class="tablewrap">
+      <table class="list">
+        <thead><tr><th>Era</th><th>Player</th><th>Ticket #</th><th>Cleaned</th><th>File name</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap site">Comfy Builders Guild rep tools. Practice in your own world before you touch the live server.</footer>
+<script>
+let DATA = { files: [] };
+const $ = function (id) { return document.getElementById(id); };
+function td(text, cls) { const c = document.createElement('td'); c.textContent = text; if (cls) c.className = cls; return c; }
+function link(text, href, blank) { const a = document.createElement('a'); a.textContent = text; a.href = href; if (blank) { a.target = '_blank'; a.rel = 'noopener'; } return a; }
+function draw() {
+  const era = $('era').value, q = $('q').value.trim().toLowerCase();
+  const list = DATA.files.filter(function (f) {
+    return (!era || f.era === era) && (!q || (f.player + ' ' + f.ticket + ' ' + f.file).toLowerCase().indexOf(q) !== -1);
+  }).sort(function (a, b) { return b.era.localeCompare(a.era) || a.player.localeCompare(b.player); });
+  const body = $('rows'); body.textContent = '';
+  if (!list.length) {
+    const tr = document.createElement('tr'), c = td(DATA.files.length ? 'Nothing found. Try All eras or a shorter search.' : 'No rewinds to show yet.');
+    c.colSpan = 6; c.className = 'muted'; tr.appendChild(c); body.appendChild(tr);
+  }
+  list.forEach(function (f) {
+    const tr = document.createElement('tr');
+    tr.appendChild(td(f.era)); tr.appendChild(td(f.player)); tr.appendChild(td(f.ticket)); tr.appendChild(td(f.cleaned));
+    tr.appendChild(td(f.file, 'mono'));
+    const act = document.createElement('td'), box = document.createElement('div'); box.className = 'actions';
+    if (f.url && /^https:\/\//.test(f.url)) box.appendChild(link('⬇ Download', f.url, true));
+    box.appendChild(link('Place', 'place.html?f=' + encodeURIComponent(f.file)));
+    box.appendChild(link('Prepare', 'prepare.html?f=' + encodeURIComponent(f.file)));
+    act.appendChild(box); tr.appendChild(act); body.appendChild(tr);
+  });
+  if (DATA.ok) $('status').textContent = list.length + ' of ' + DATA.files.length + ' rewinds shown' + (DATA.settings.refreshed ? ' · list refreshed ' + DATA.settings.refreshed : '');
+}
+$('era').addEventListener('change', draw); $('q').addEventListener('input', draw);
+rtLoad().then(function (d) {
+  DATA = d;
+  d.files.map(function (f) { return f.era; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort().reverse()
+    .forEach(function (e) { const o = document.createElement('option'); o.value = o.textContent = e; $('era').appendChild(o); });
+  $('status').textContent = d.msg; $('status').classList.toggle('bad', !d.ok);
+  draw();
+});
+</script>
+</body>
+</html>

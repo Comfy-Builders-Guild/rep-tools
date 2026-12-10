@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Start Here · Architect Rewind Tool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="rewind.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Architect Rewind Tool</p>
+      <h1>START HERE</h1>
+    </div>
+    <p class="tagline">Saving, placing and finding player rewinds. Practice in your own world before you touch the live server.</p>
+  </div>
+  <nav class="tabs" aria-label="Architect Rewind Tool"><div class="wrap">
+    <a href="index.html" aria-current="page">Start Here</a>
+    <a href="prepare.html">Prepare the Rewind</a>
+    <a href="place.html">Place a Rewind</a>
+    <a href="library.html">Player Rewind Library</a>
+    <a href="cheat.html">Cheat Sheet</a>
+  </div></nav>
+  <div class="stripe"></div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Which page do I need?</h2>
+    <div class="tiles">
+      <a class="tile" href="prepare.html"><b>Prepare the Rewind</b><small>The first time you place a player's rewind. Load it, copy your pin piece's rotation, and get the commands to clean it and save it at 0,0,0.</small></a>
+      <a class="tile" href="place.html"><b>Place a Rewind</b><small>Placing a player's rewind. Pick their file and how far to turn it, and get the download link and the commands.</small></a>
+      <a class="tile" href="library.html"><b>Player Rewind Library</b><small>Every player rewind by era, with a download link. Filter by era or search for a player.</small></a>
+      <a class="tile" href="cheat.html"><b>Cheat Sheet</b><small>The 11.25 rotation chart, every Rewind command and argument, and what the words mean.</small></a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Mods you need</h2>
+<dl class="rules"><div><dt>Rewind</dt><dd>Saves and loads builds.</dd></div><div><dt>ComfyGizmo</dt><dd>Resets rotation and copies a piece's rotation. Set keys for <code class="inline">resetAllRotationKey</code> and <code class="inline">copyPieceRotation</code>.</dd></div><div><dt>Euler's Ruler</dt><dd>Shows the rotation of the piece you're looking at. This is where the number for Prepare the Rewind comes from.</dd></div><div><dt>Remarkable</dt><dd>Shows the yellow LocationProxy bubbles.</dd></div><div><dt>Snap Points Made Easy</dt><dd>Snaps the pin onto the LocationProxy. Note your hotkeys.</dd></div><div><dt>Sharingan</dt><dd>Shows more details on the piece you're looking at.</dd></div></dl>
+  </section>
+
+  <section class="card">
+    <h2>Your builds folder</h2>
+<dl class="rules"><div><dt>Where it is</dt><dd>Inside your Valheim folder, usually <code class="inline">C:\Program Files (x86)\Steam\steamapps\common\Valheim\builds</code>. It's the same Valheim folder you install mods into by hand.</dd></div><div><dt>No builds folder yet?</dt><dd>In game, type <code class="inline">/sb --fn=test --r=10</code> once. That makes the folder.</dd></div><div><dt>Downloaded rewinds</dt><dd>Put them in the builds folder (or a subfolder). Then <code class="inline">--fn=</code> is the path from inside builds, like <code class="inline">--fn=E18\TLE_Ace_4050</code>.</dd></div><div><dt>Don't type builds\</dt><dd>Rewind already starts in the builds folder. <code class="inline">--fn=builds\...</code> looks for builds\builds\... and fails with "Unable to find file".</dd></div></dl>
+  </section>
+
+  <section class="card">
+    <h2>Rules that save headaches</h2>
+<dl class="rules"><div><dt>Practice first</dt><dd>Do it 4 or 5 times in your own world (call it Builder Sandbox) before doing it on the live Comfy server.</dd></div><div><dt>Save at 0,0,0</dt><dd>Every build should be saved with its pieces at 0,0,0. Then turning it later is simple math.</dd></div><div><dt>--br or --rot, never neither</dt><dd>Load with <code class="inline">--br</code> to keep the saved rotation, or <code class="inline">--rot=0,X,0</code> to turn it. Leaving both off loads it turned at random.</dd></div><div><dt>Turn in 11.25s</dt><dd>Always turn by a multiple of 11.25 (0, 45, 90, 135, 180, 225, 270, 315 are the usual ones) so players can keep building on it.</dd></div><div><dt>/undolb is powerful</dt><dd>Each <code class="inline">/undolb</code> removes the last build you loaded. Running it twice removes two. It also stops working once someone changes the build.</dd></div><div><dt>Pick the spot carefully</dt><dd>Not in a high instance or busy area, and don't take up lots of space in wanted biomes like the Meadows.</dd></div></dl>
+  </section>
+</main>
+
+<footer class="wrap site">Comfy Builders Guild rep tools. Practice in your own world before you touch the live server.</footer>
+<script>
+
+</script>
+</body>
+</html>

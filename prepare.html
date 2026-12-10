@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Prepare the Rewind · Architect Rewind Tool</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="rewind.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Architect Rewind Tool</p>
+      <h1>PREPARE THE REWIND</h1>
+    </div>
+    <p class="tagline">The first time you place a player rewind: log into your private world, go out over the middle of the ocean, up high, and follow the steps.</p>
+  </div>
+  <nav class="tabs" aria-label="Architect Rewind Tool"><div class="wrap">
+    <a href="index.html">Start Here</a>
+    <a href="prepare.html" aria-current="page">Prepare the Rewind</a>
+    <a href="place.html">Place a Rewind</a>
+    <a href="library.html">Player Rewind Library</a>
+    <a href="cheat.html">Cheat Sheet</a>
+  </div></nav>
+  <div class="stripe"></div>
+</header>
+
+<main class="wrap">
+  <div class="cols">
+    <div style="display:grid;gap:18px">
+      <section class="card">
+        <h2>Fill these in</h2>
+        <div class="fields">
+          <div class="field"><label for="file">Rewind file name</label>
+            <input id="file" list="files" autocomplete="off" placeholder="Start typing the player's name">
+            <datalist id="files"></datalist>
+            <p class="hint">Pick from the list, or type a file name exactly as it's named in your builds folder (no builds\).</p></div>
+          <div class="field"><label for="rot">Rotation of your pin piece (middle number)</label>
+            <input id="rot" type="number" step="any" inputmode="decimal" placeholder="From step 3">
+            <p class="hint">Copy the piece rotation in step 3 and type the middle number, whatever it is.</p></div>
+          <div class="row2">
+            <div class="field"><label for="rad">Radius</label><input id="rad" type="number" min="1" step="1" value="15">
+              <p class="hint">Big enough to cover the whole build. Step 7 helps you check.</p></div>
+            <div class="field"><label for="as">Save the clean rewind as</label><input id="as" autocomplete="off">
+              <p class="hint">Blank adds _clean to the name.</p></div>
+          </div>
+          <p class="status" id="status">Loading the rewind list...</p>
+        </div>
+      </section>
+      <section class="card">
+        <h2>The math</h2>
+        <div class="big" id="turn">Type the rotation</div>
+        <p class="hint">360 minus the middle number. That's how far to turn it so it ends up at 0,0,0.</p>
+      </section>
+    </div>
+    <section class="card">
+      <h2>Steps</h2>
+      <ol class="steps">
+        <li><b>Log into a private world</b><span class="why">Don't do this step on the live server. Best place is out over the middle of the ocean, up high.</span></li>
+        <li><b>First load</b><div class="cmd" id="c2"><code></code></div></li>
+        <li><b>Pick your pin piece</b><span class="why">Pick the piece you'll pin for the save and copy its piece rotation (ComfyGizmo). Type the middle number in the box on the left.</span></li>
+        <li><b>Undo the first load</b><div class="cmd" id="c4"><code>/undolb</code></div></li>
+        <li><b>Load the build turned</b><div class="cmd" id="c5"><code></code></div><span class="why">Turning it like this puts it at 0,0,0.</span></li>
+        <li><b>Clean it</b><span class="why">Copy the piece rotation again; it should read 0, 0, 0. Now it's ready to clean.</span></li>
+        <li><b>Pin and check the radius</b><div class="cmd" id="c7"><code></code></div><span class="why">Put a pin on the same piece you picked in step 3, then make the radius cover the whole build.</span></li>
+        <li><b>Save the clean rewind</b><div class="cmd" id="c8"><code></code></div><span class="why">Saves a new file at the new 0,0,0 origin.</span></li>
+      </ol>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap site">Comfy Builders Guild rep tools. Practice in your own world before you touch the live server.</footer>
+<script>
+let DATA = { files: [] };
+const $ = function (id) { return document.getElementById(id); };
+function draw() {
+  const f = rtFileOf($('file').value), y = $('rot').value.trim(), r = $('rad').value.trim() || '15';
+  const as = $('as').value.trim() || (f ? f + '_clean' : '');
+  $('as').placeholder = f ? f + '_clean' : 'name_clean';
+  rtCmd($('c2'), '/lb --fn=' + (f || '<name>') + ' --br', !!f);
+  let turn = null;
+  if (y !== '' && !isNaN(Number(y))) turn = rtRound(((360 - Number(y)) % 360 + 360) % 360);
+  $('turn').textContent = turn === null ? 'Type the rotation' : turn === 0 ? '0 (already at 0,0,0, keep using --br)' : turn;
+  if (!f) rtCmd($('c5'), '(pick or type the file name first)', false);
+  else if (turn === null) rtCmd($('c5'), '(type the rotation first)', false);
+  else rtCmd($('c5'), '/lb --fn=' + f + (turn === 0 ? ' --br' : ' --rot=0,' + turn + ',0'), true);
+  rtCmd($('c7'), '/showr --r=' + r, true);
+  rtCmd($('c8'), as ? '/sb --fn=' + as + ' --r=' + r : '(pick or type the file name first)', !!as);
+}
+['file', 'rot', 'rad', 'as'].forEach(function (id) { $(id).addEventListener('input', draw); });
+const q = new URLSearchParams(location.search).get('f');
+if (q) $('file').value = q;
+rtWireCopy(); draw();
+rtLoad().then(function (d) {
+  DATA = d; rtFillList($('files'), d.files);
+  $('status').textContent = d.msg; $('status').classList.toggle('bad', !d.ok);
+  if (q) { const hit = rtFind(d.files, q); if (hit) $('file').value = rtLabel(hit); }
+  draw();
+});
+</script>
+</body>
+</html>
