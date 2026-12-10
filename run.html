@@ -17,7 +17,6 @@
       <p class="eyebrow">Architect Rewind Tool</p>
       <h1>RUN A REWIND</h1>
     </div>
-    <p class="tagline">The whole job, top to bottom: clean it in your private world, place it on the live server, close out the ticket. Tick each step as you go.</p>
   </div>
   <nav class="tabs" aria-label="Architect Rewind Tool"><div class="wrap">
     <a href="index.html">Start Here</a>
@@ -29,9 +28,7 @@
 </header>
 
 <main class="wrap">
-  <div class="progress noprint">
-    <b id="progTxt">0 of 0 done</b>
-    <div class="track"><div class="fill" id="progFill"></div></div>
+  <div class="btns noprint" style="justify-content:flex-end">
     <button type="button" class="ghost" id="reset">Start over</button>
   </div>
 
@@ -79,42 +76,47 @@
       </dl>
       <p class="status" id="status">Loading the rewind list...</p>
     </div>
-    <ol class="steps" style="margin-top:14px"><li data-k="dl"><b>Download it into your builds folder (or the subfolder above)</b><label class="done"><input type="checkbox" data-k="dl"> Done</label></li></ol>
+    <ol class="steps" style="margin-top:14px"><li><b>Download it into your builds folder (or the subfolder above)</b></li></ol>
   </section>
 
   <section class="card stage">
     <h2><span class="n">2</span>Get it to 0,0,0</h2>
     <p class="where">In your private world, out over the middle of the ocean, up high. Never on the live server.</p>
-    <ol class="steps"><li data-k="pw"><b>Log into your private world</b><label class="done"><input type="checkbox" data-k="pw"> Done</label></li><li data-k="lb1"><b>First load</b><div class="cmd" id="cLb1"><code></code></div><label class="done"><input type="checkbox" data-k="lb1"> Done</label></li><li data-k="rot"><b>Pick your pin piece and type its rotation</b><div class="inline-field"><input id="rot" type="number" step="any" inputmode="decimal" placeholder="Middle number"></div><span class="why">Any piece works; a corner is fine. Copy its piece rotation (ComfyGizmo) and type the middle number, whatever it is.</span><label class="done"><input type="checkbox" data-k="rot"> Done</label></li><li data-k="undo"><b>Undo the first load</b><div class="cmd"><code>/undolb</code></div><label class="done"><input type="checkbox" data-k="undo"> Done</label></li><li data-k="lb2"><b>Load it turned to 0,0,0</b><div class="cmd" id="cLb2"><code></code></div><span class="why"><span id="math"></span></span><label class="done"><input type="checkbox" data-k="lb2"> Done</label></li><li data-k="zero"><b>Check the same piece now reads 0,0,0</b><span class="why">Copy its piece rotation again. If it isn't 0, 0, 0, /undolb and check the number you typed.</span><label class="done"><input type="checkbox" data-k="zero"> Done</label></li>
+    <ol class="steps"><li><b>Log into your private world</b></li><li><b>First load</b><div class="cmd" id="cLb1"><code></code></div></li><li><b>Pick your pin piece and type its rotation</b><div class="inline-field"><input id="rot" type="number" step="any" inputmode="decimal" placeholder="Middle number"></div><span class="why">Any piece works; a corner is fine. Copy its piece rotation (ComfyGizmo) and type the middle number, whatever it is.</span></li><li><b>Undo the first load</b><div class="cmd"><code>/undolb</code></div></li><li><b>Load it turned to 0,0,0</b><div class="cmd" id="cLb2"><code></code></div><span class="why"><span id="math"></span></span></li><li><b>Check the same piece now reads 0,0,0</b><span class="why">Copy its piece rotation again. If it isn't 0, 0, 0, /undolb and check the number you typed.</span></li>
     </ol>
   </section>
 
   <section class="card stage">
     <h2><span class="n">3</span>Find the radius</h2>
-    <ol class="steps"><li data-k="pin"><b>Put a pin on that same piece</b><span class="why">Build hammer > Misc tab > Pin, or stand on it and type /pin.</span><label class="done"><input type="checkbox" data-k="pin"> Done</label></li><li data-k="rad"><b>Find a radius that covers the whole build</b><div class="inline-field"><label for="rad" style="margin:0">Radius</label><input id="rad" type="number" min="1" step="1" placeholder="like 30"></div><div class="cmd" id="cShow"><code></code></div><span class="why">Try a number, look at the circle, change it until nothing hangs outside. Leave a little extra.</span><label class="done"><input type="checkbox" data-k="rad"> Done</label></li>
+    <ol class="steps"><li><b>Put a pin on that same piece</b><span class="why">Build hammer > Misc tab > Pin, or stand on it and type /pin.</span></li><li><b>Find a radius that covers the whole build</b><div class="inline-field"><label for="rad" style="margin:0">Radius</label><input id="rad" type="number" min="1" step="1" placeholder="like 30"></div><div class="cmd" id="cShow"><code></code></div><span class="why">Try a number, look at the circle, change it until nothing hangs outside. Leave a little extra.</span></li>
     </ol>
   </section>
 
   <section class="card stage">
     <h2><span class="n">4</span>Clean it</h2>
     <div class="weekbox" id="weekBox"></div>
-    <ol class="steps" style="margin-top:14px"><li data-k="swapdl"><b>Download the swap replay for this radius</b><div class="btns"><button type="button" class="dl" id="swapBtn" disabled>⬇ Download</button></div><span class="why">It saves to your Downloads folder. Move it into your Valheim\replay folder.</span><label class="done"><input type="checkbox" data-k="swapdl"> Done</label></li><li data-k="swap"><b>Stand in the middle of the build, then run it</b><div class="cmd" id="cSwap"><code></code></div><span class="why">The replay cleans everything within the radius around where you're standing.</span><label class="done"><input type="checkbox" data-k="swap"> Done</label></li><li data-k="stands"><b>Check every item stand</b><div id="standTxt" class="why"></div><span class="why">Walk the whole build. Take off anything that isn't allowed this week (see the box above).</span><label class="done"><input type="checkbox" data-k="stands"> Done</label></li>
+    <ol class="steps" style="margin-top:14px"><li><b>Download the swap replay for this radius</b><div class="btns"><button type="button" class="dl" id="swapBtn" disabled>⬇ Download</button></div><span class="why">It saves to your Downloads folder. Move it into your Valheim\replay folder.</span></li><li><b>Stand in the middle of the build, then run it</b><div class="cmd" id="cSwap"><code></code></div><span class="why">The replay cleans everything within the radius around where you're standing.</span></li><li><b>Check every item stand</b><div id="standTxt" class="why"></div><span class="why">Walk the whole build. Take off anything that isn't allowed this week (see the box above).</span></li>
       <li class="extra" id="countLi"><b>Count commands</b><div id="countBox" style="display:grid;gap:6px"></div><span class="why" id="countWhy"></span></li>
     </ol>
   </section>
 
   <section class="card stage">
     <h2><span class="n">5</span>Save it</h2>
-    <div class="field" style="max-width:420px;margin-bottom:12px"><label for="as">Save the clean rewind as</label><input id="as" autocomplete="off">
-      <p class="hint">Blank adds _clean to the name.</p></div>
-    <ol class="steps"><li data-k="sb"><b>Save the clean rewind</b><div class="cmd" id="cSb"><code></code></div><span class="why">Saves it around your pin, at the new 0,0,0.</span><label class="done"><input type="checkbox" data-k="sb"> Done</label></li>
+    <div class="row2" style="max-width:640px;margin-bottom:12px">
+      <div class="field"><label for="ticket">Ticket number</label><input id="ticket" autocomplete="off" inputmode="numeric" placeholder="From this request's ticket">
+        <p class="hint">Goes into the saved file's name.</p></div>
+      <div class="field"><label for="as">Save the clean rewind as</label><input id="as" autocomplete="off">
+        <p class="hint">Leave blank to use the name shown.</p></div>
+    </div>
+    <ol class="steps"><li><b>Save the clean rewind</b><div class="cmd" id="cSb"><code></code></div><span class="why">Saves it around your pin, at the new 0,0,0.</span></li>
     </ol>
   </section>
 
   <section class="card stage">
     <h2><span class="n">6</span>Place it on the live server</h2>
     <div class="fields" style="max-width:640px;margin-bottom:14px">
-      <div class="field"><label for="pos">Player's coordinates</label><input id="pos" autocomplete="off" placeholder="x y z or x,y,z, from the ticket"></div>
+      <div class="field"><label for="pos">Player's coordinates</label><input id="pos" autocomplete="off" placeholder="Paste what the player put in the ticket">
+        <p class="hint" id="posRead">Paste it as-is. Labels, commas and extra words are fine.</p></div>
       <div class="field"><label>Place it</label>
         <div class="seg" id="where"><button type="button" data-v="pin">At a pin</button><button type="button" data-v="pos">At the coordinates</button><button type="button" data-v="stand">Where I'm standing</button></div></div>
       <div class="row2">
@@ -126,14 +128,14 @@
           <p class="hint">Adds --ig=portal,portal_wood</p></div>
       </div>
     </div>
-    <ol class="steps"><li data-k="go"><b>Go to the player's coordinates</b><div class="cmd" id="cTele"><code></code></div><label class="done"><input type="checkbox" data-k="go"> Done</label></li><li data-k="pin2"><b>Place the pin</b><span class="why"><span id="pinTxt"></span></span><label class="done"><input type="checkbox" data-k="pin2"> Done</label></li><li data-k="place"><b>Load it</b><div class="cmd" id="cPlace"><code></code></div><span class="why">Loads the clean file you saved in step 5.</span><label class="done"><input type="checkbox" data-k="place"> Done</label></li>
-      <li class="extra"><b>Wrong spot?</b><div class="cmd"><code>/undolb</code></div><span class="why">Removes the last build you loaded. Only once!</span></li>
+    <ol class="steps"><li><b>Go to the player's coordinates</b><div class="cmd" id="cTele"><code></code></div></li><li><b>Place the pin</b><span class="why"><span id="pinTxt"></span></span></li><li><b>Load it</b><div class="cmd" id="cPlace"><code></code></div><span class="why">Loads the clean file you saved in step 5.</span></li>
+      <li class="extra"><b>Is the placement not quite right?</b><div class="cmd"><code>/undolb</code></div><span class="why">Removes the last build you loaded. Only once!</span></li>
     </ol>
   </section>
 
   <section class="card stage">
     <h2><span class="n">7</span>Finish the ticket</h2>
-    <ol class="steps"><li data-k="shot"><b>Screenshot it and post it in the ticket</b><span class="why">Add a note to the player that it's placed.</span><label class="done"><input type="checkbox" data-k="shot"> Done</label></li><li data-k="wait"><b>Wait for the player before closing the ticket</b><span class="why">They either accept the placement or ask for changes. Close it once they're happy.</span><label class="done"><input type="checkbox" data-k="wait"> Done</label></li>
+    <ol class="steps"><li><b>Screenshot it and post it in the ticket</b><span class="why">Add a note to the player that it's placed.</span></li><li><b>Wait for the player before closing the ticket</b><span class="why">They either accept the placement or ask for changes. Close it once they're happy.</span></li>
     </ol>
   </section>
 </main>
@@ -144,8 +146,8 @@ let DATA = { files: [], settings: JSON.parse(JSON.stringify(RT_DEFAULTS)) };
 let TEMPLATE = null;
 const $ = function (id) { return document.getElementById(id); };
 const KEY = 'rtRun';
-const FIELDS = ['file', 'sub', 'rot', 'rad', 'as', 'pos', 'turn'];
-let S = { where: 'pin', checks: {} };
+const FIELDS = ['file', 'sub', 'rot', 'rad', 'ticket', 'as', 'pos', 'turn'];
+let S = { where: 'pin', fold: {} };
 try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 FIELDS.forEach(function (id) { if (S[id] !== undefined) $(id).value = S[id]; });
 $('noportal').checked = !!S.noportal;
@@ -153,6 +155,25 @@ function save() {
   FIELDS.forEach(function (id) { S[id] = $(id).value; });
   S.noportal = $('noportal').checked;
   try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+}
+
+// Pulls X, Y, Z out of whatever the player wrote: "Position: (1, 2, 3)", "x: 1 y: 2 z: 3", "1,2,3", "I'm at 1 2 3"
+function rtXYZ(text) {
+  const t = String(text || '');
+  if (!t.trim()) return { ok: false, msg: 'Paste it as-is. Labels, commas and extra words are fine.' };
+  const num = '(-?\\d+(?:\\.\\d+)?)';
+  const got = {};
+  let m; const re = new RegExp('\\b([xyz])\\s*[:=]?\\s*' + num, 'gi');
+  while ((m = re.exec(t))) { const k = m[1].toLowerCase(); if (got[k] === undefined) got[k] = m[2]; }
+  let x, y, z;
+  if (got.x !== undefined && got.y !== undefined && got.z !== undefined) { x = got.x; y = got.y; z = got.z; }
+  else {
+    const n = t.match(/-?\d+(?:\.\d+)?/g) || [];
+    if (n.length === 2) return { ok: false, bad: true, msg: 'Only found 2 numbers. That\'s usually X and Z from the map, with no height. Add the height (Y) in the middle, like X Y Z.' };
+    if (n.length < 2) return { ok: false, bad: true, msg: 'Couldn\'t find coordinates in that. It needs 3 numbers: X Y Z.' };
+    x = n[0]; y = n[1]; z = n[2];
+  }
+  return { ok: true, x: x, y: y, z: z, msg: 'Read as X ' + x + ' · Y ' + y + ' · Z ' + z + '. Check it matches the ticket.' };
 }
 
 function draw() {
@@ -222,17 +243,20 @@ function draw() {
   rtWireCopy();
 
   // 5. save
-  const as = $('as').value.trim() || (name ? name + '_clean' : '');
-  $('as').placeholder = name ? name + '_clean' : 'name_clean';
+  const tk = $('ticket').value.trim().replace(/[^0-9A-Za-z-]/g, '');
+  const auto = name ? name + (tk ? '_' + tk : '') + '_clean' : '';
+  const as = $('as').value.trim() || auto;
+  $('as').placeholder = auto || 'name_ticket_clean';
   if (!as) rtCmd($('cSb'), '(pick the rewind first)', false);
   else if (!radOk) rtCmd($('cSb'), '(type the radius in step 3 first)', false);
   else rtCmd($('cSb'), '/sb --fn=' + as + ' --r=' + r, true);
 
   // 6. place
   $('where').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === S.where)); });
-  const pos = $('pos').value.trim().replace(/[,\s]+/g, ' ').trim();
-  const xyz = pos.split(' ').filter(String);
-  const posOk = xyz.length === 3 && xyz.every(function (v) { return !isNaN(Number(v)); });
+  const P = rtXYZ($('pos').value);
+  const posOk = P.ok, xyz = P.ok ? [P.x, P.y, P.z] : [];
+  $('posRead').textContent = P.msg;
+  $('posRead').classList.toggle('bad', !!P.bad);
   rtCmd($('cTele'), posOk ? '/teleto ' + xyz.join(' ') : '(type the coordinates first)', posOk);
   $('pinTxt').textContent = S.where === 'pin' ? 'Build hammer > Misc tab > Pin where it should go, or stand there and type /pin.' : 'No pin needed when placing ' + (S.where === 'pos' ? 'at the coordinates.' : 'where you\'re standing.');
   const tv = $('turn').value.trim(), tn = tv === '' ? 0 : Number(tv);
@@ -243,12 +267,19 @@ function draw() {
   else if (S.where === 'pos') rtCmd($('cPlace'), posOk ? '/lb --fn=' + as + ' --pos=' + xyz.join(',') + tail : '(type the coordinates first)', posOk);
   else rtCmd($('cPlace'), '/lb --fn=' + as + tail, true);
 
-  // progress
-  const boxes = document.querySelectorAll('input[data-k]');
-  let n = 0;
-  boxes.forEach(function (c) { c.checked = !!S.checks[c.dataset.k]; c.closest('li').classList.toggle('ok', c.checked); if (c.checked) n++; });
-  $('progTxt').textContent = n + ' of ' + boxes.length + ' done';
-  $('progFill').style.width = (boxes.length ? 100 * n / boxes.length : 0) + '%';
+  // minimize / expand on each section
+  S.fold = S.fold || {};
+  document.querySelectorAll('.stage').forEach(function (sec, i) {
+    sec.classList.toggle('collapsed', !!S.fold[i]);
+    let btn = sec.querySelector('h2 .secbtn');
+    if (!btn) {
+      btn = document.createElement('button'); btn.type = 'button'; btn.className = 'secbtn';
+      btn.addEventListener('click', function () { S.fold[i] = !S.fold[i]; save(); draw(); });
+      sec.querySelector('h2').appendChild(btn);
+    }
+    btn.textContent = S.fold[i] ? '+ Expand' : '− Minimize';
+    btn.setAttribute('aria-expanded', String(!S.fold[i]));
+  });
 }
 
 [45, 90, 135, 180, 225, 270, 315].forEach(function (v) {
@@ -258,13 +289,10 @@ function draw() {
 });
 $('where').querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { S.where = b.dataset.v; save(); draw(); }); });
 FIELDS.concat(['noportal']).forEach(function (id) { $(id).addEventListener('input', function () { save(); draw(); }); });
-document.querySelectorAll('input[data-k]').forEach(function (c) {
-  c.addEventListener('change', function () { S.checks[c.dataset.k] = c.checked; save(); draw(); });
-});
 $('reset').addEventListener('click', function () {
-  if (!confirm('Clear every box and field and start a new rewind?')) return;
+  if (!confirm('Clear every field and start a new rewind?')) return;
   FIELDS.forEach(function (id) { $(id).value = ''; }); $('noportal').checked = false;
-  S = { where: 'pin', checks: {} }; save(); draw(); window.scrollTo(0, 0);
+  S = { where: 'pin', fold: {} }; save(); draw(); window.scrollTo(0, 0);
 });
 $('swapBtn').addEventListener('click', function () {
   const r = $('rad').value.trim(); if (!TEMPLATE || !(Number(r) > 0)) return;
@@ -277,7 +305,7 @@ $('swapBtn').addEventListener('click', function () {
 
 const q = new URLSearchParams(location.search).get('f');
 if (q && rtFileOf($('file').value) !== q) {   // opened from the Library with a different file: start fresh on that one
-  FIELDS.forEach(function (id) { $(id).value = ''; }); S = { where: 'pin', checks: {} }; $('file').value = q; save();
+  FIELDS.forEach(function (id) { $(id).value = ''; }); S = { where: 'pin', fold: {} }; $('file').value = q; save();
 }
 if (!localStorage.getItem('rtQuickSeen')) { $('quickBox').open = true; try { localStorage.setItem('rtQuickSeen', '1'); } catch (e) {} }
 rtWireCopy(); draw();
