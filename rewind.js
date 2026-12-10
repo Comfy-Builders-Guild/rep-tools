@@ -4,7 +4,7 @@
 // The Sheet's Refresh writes a "Web" tab, and only that tab is published to the web as CSV.
 // Paste that published CSV link into RT_WEB_URL below.
 
-const RT_WEB_URL = '';   // File > Share > Publish to web > "Web" tab > Comma-separated values (.csv) > Publish > copy the link
+const RT_WEB_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vS6BA28dNw5t8JVApo4ZsRWWEzTxNnjz37w44BzBm2U6Dx_mzTd2aiiz-n8qlXOOKN5DVQXw_tYiUQn/pub?gid=2031694097&single=true&output=csv';   // File > Share > Publish to web > "Web" tab > Comma-separated values (.csv) > Publish > copy the link
 
 // Used until the Sheet is connected (or if it can't be reached)
 const RT_DEFAULTS = { era: 'E18', swap: '!ArchitectSwap_', sub: 'builderse18\\PlayerRewinds', refreshed: '' };
